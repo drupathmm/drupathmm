@@ -1,61 +1,83 @@
- 
-<div align="center">
+ <div align="center">
 
-# Drupath M M
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,50:161B22,100:30363D&text=Drupath%20M%20M&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20things.%20Breaking%20things.%20Learning.&descAlignY=60&descSize=14&animation=fadeIn" />
 
-### `Developer by curiosity. Engineer by debugging.`
-
-Building things for the web, mobile, and occasionally fixing things that weren't broken.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Flutter+%26+React+Enthusiast;PostgreSQL+%26+Supabase+Builder;Turning+ideas+into+software;Probably+debugging+something..." />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/drupathmm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/drupathmm)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:drupathmm01@gmail.com)
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Flutter+%2B+Dart;React+%2B+TypeScript;PostgreSQL+%2B+Supabase;Turning+coffee+into+commits." alt="Typing SVG" />
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/drupathmm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/drupathmm)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:drupathmm01@gmail.com)
 
 </div>
 
 ---
 
-### `$ whoami`
+### `01 / ABOUT`
 
-BCA graduate | Full-Stack Developer | Flutter Development Intern @ DevsMoon
+```js
+const drupath = {
+  role: "Flutter Development Intern",
+  education: "BCA Graduate",
+  location: "Kerala, India",
+  interests: [
+    "Software Engineering",
+    "Full-Stack Development",
+    "Database Architecture",
+    "Building Useful Things"
+  ],
+  currentlyLearning: "Something new, as usual."
+};
+```
 
-Interested in software engineering, thoughtful architecture, and building things that actually work.
+### `02 / TECH ARSENAL`
 
-Currently exploring better ways to build, break, debug, and rebuild software.
+<div align="center">
 
-### `$ tech-stack`
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,typescript,nodejs,python,postgres,supabase,firebase,tailwind,git,github,docker,vscode&perline=7&theme=dark" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,typescript,nodejs,python,supabase,postgres,firebase,tailwind,git,github,docker,vscode&theme=dark" />
-</p>
+</div>
 
-### `$ ls ./projects`
+### `03 / SELECTED PROJECTS`
 
 | Project | Description |
-|---|---|
-| [GoCart](https://github.com/drupathmm/gocart) | Full-stack e-commerce platform built with Flutter, Supabase and PostgreSQL. |
-| [Crypto Tracker](https://github.com/drupathmm/crypto-tracker) | Cryptocurrency dashboard for tracking markets, portfolios and trends. |
-| [HabitFlow](https://github.com/drupathmm/habitflow) | A simple combination of habit tracking and expense management. |
-| [Portfolio](https://github.com/drupathmm/portfolio) | My little corner of the internet. |
+|:--|:--|
+| 🛒 [GoCart](https://github.com/drupathmm/gocart) | E-commerce platform with Flutter, Supabase & PostgreSQL. |
+| 📈 [Crypto Tracker](https://github.com/drupathmm/crypto-tracker) | Cryptocurrency market and portfolio dashboard. |
+| 🔥 [HabitFlow](https://github.com/drupathmm/habitflow) | Habit tracking meets personal finance. |
+| 🌐 [Portfolio](https://github.com/drupathmm/portfolio) | My little corner of the internet. |
 
-### `$ git status`
+### `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=drupathmm&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drupathmm&layout=compact&hide_border=true&theme=transparent" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=drupathmm&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drupathmm&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=drupathmm&theme=transparent&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=drupathmm&theme=github-dark-blue&hide_border=true" />
 
 <br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=drupathmm&theme=github-compact&hide_border=true&area=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=drupathmm&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+### `05 / CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/drupathmm/drupathmm/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+
+</div>
+
+### `06 / RANDOM DEVELOPER HUMOUR`
+
+<div align="center">
+
+<img src="https://readme-jokes.vercel.app/api?theme=github_dark&hideBorder" alt="Random developer joke" />
 
 </div>
 
@@ -63,13 +85,14 @@ Currently exploring better ways to build, break, debug, and rebuild software.
 
 <div align="center">
 
-### `while(alive) { keepBuilding(); }`
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:30363D,100:0D1117&section=footer" />
 
-<sub>Less talking. More building. Occasional stack overflow.</sub>
+**`while (alive) { build(); learn(); repeat(); }`**
 
-<br/>
+<sub>Made with curiosity, caffeine, and questionable debugging decisions.</sub>
 
-<img src="https://komarev.com/ghpvc/?username=drupathmm&style=flat-square&color=8b949e&label=PROFILE+VIEWS" />
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=drupathmm&style=for-the-badge&color=161B22&label=PROFILE+VISITORS" />
 
 </div>
-
